@@ -1,0 +1,7 @@
+{
+  "name": "Maps Review Widget Generator",
+  "description": "An application that uses Gemini with Google Maps grounding to generate a custom HTML, CSS, and JavaScript widget to display the review count and average rating for any given place.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
